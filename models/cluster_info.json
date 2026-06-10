@@ -1,0 +1,5 @@
+{
+    "clusters": 5,
+    "silhouette_score": 0.2852,
+    "total_customers": 400
+}

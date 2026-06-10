@@ -1,0 +1,401 @@
+customer_id,name,Age,gender,city,income,tenure,segment
+1,Vihaan_1,19,Female,Mumbai,49256,3,Premium
+2,Deepika_2,23,Female,Bengaluru,23905,2,Regular
+3,Rahul_3,50,Male,Mumbai,113850,11,High Value
+4,Meera_4,32,Female,Delhi,126093,14,Premium
+5,Sai_5,62,Female,Pune,56421,3,Regular
+6,Sneha_6,24,Male,Kolkata,32676,6,Budget
+7,Aisha_7,34,Male,Ahmedabad,90284,2,Loyal
+8,Aditya_8,53,Female,Pune,95674,4,Premium
+9,Vivaan_9,60,Male,Delhi,149134,2,Regular
+10,Vihaan_10,42,Female,Ahmedabad,103320,14,Budget
+11,Sai_11,41,Female,Mumbai,107841,5,Premium
+12,Aisha_12,58,Male,Mumbai,41417,8,Loyal
+13,Priya_13,58,Male,Pune,130474,13,Premium
+14,Rahul_14,20,Female,Kolkata,55093,2,Regular
+15,Sanjay_15,63,Female,Mumbai,105909,8,Loyal
+16,Rohan_16,27,Female,Chennai,52325,12,High Value
+17,Deepika_17,34,Female,Kolkata,67447,4,Regular
+18,Nikhil_18,49,Male,Bengaluru,132866,2,Regular
+19,Sai_19,61,Female,Hyderabad,70432,7,High Value
+20,Rohan_20,51,Female,Bengaluru,109166,12,Premium
+21,Deepika_21,35,Female,Hyderabad,58469,7,Regular
+22,Rohan_22,18,Female,Chennai,86542,15,Premium
+23,Ananya_23,58,Male,Chennai,69009,13,Regular
+24,Deepika_24,51,Male,Pune,84042,1,Premium
+25,Pooja_25,37,Male,Bengaluru,51571,15,High Value
+26,Aditya_26,23,Female,Hyderabad,148186,13,High Value
+27,Arjun_27,26,Female,Chennai,54741,9,High Value
+28,Meera_28,31,Male,Delhi,72296,11,Budget
+29,Rohan_29,51,Female,Hyderabad,52493,4,Premium
+30,Sneha_30,19,Male,Mumbai,20942,2,Premium
+31,Rahul_31,22,Male,Pune,29287,9,Regular
+32,Priya_32,60,Female,Mumbai,90678,3,High Value
+33,Sanjay_33,48,Male,Ahmedabad,125840,7,Regular
+34,Vihaan_34,24,Female,Pune,75519,7,Loyal
+35,Vivaan_35,61,Male,Bengaluru,72772,12,Budget
+36,Vihaan_36,33,Male,Mumbai,90292,8,Regular
+37,Meera_37,29,Female,Ahmedabad,52742,14,Premium
+38,Rohan_38,53,Male,Bengaluru,105477,9,Premium
+39,Aditya_39,33,Male,Kolkata,83653,8,Regular
+40,Kavya_40,21,Male,Kolkata,20282,7,Budget
+41,Rohan_41,36,Female,Ahmedabad,40289,4,Budget
+42,Krishna_42,21,Male,Pune,27492,1,High Value
+43,Kiran_43,50,Male,Bengaluru,145931,9,Premium
+44,Sai_44,22,Male,Mumbai,72923,2,High Value
+45,Rahul_45,55,Male,Hyderabad,74948,11,High Value
+46,Sanjay_46,51,Female,Delhi,46772,11,Budget
+47,Rahul_47,34,Female,Chennai,108039,11,Budget
+48,Rohan_48,38,Male,Bengaluru,80068,10,High Value
+49,Vihaan_49,22,Male,Delhi,37361,15,Budget
+50,Aditya_50,33,Female,Delhi,40676,8,High Value
+51,Ananya_51,57,Male,Delhi,142127,11,Premium
+52,Arjun_52,34,Male,Hyderabad,117310,9,Regular
+53,Priya_53,36,Male,Pune,46685,11,Budget
+54,Nikhil_54,49,Female,Bengaluru,32097,11,Loyal
+55,Priya_55,20,Male,Pune,121072,3,Budget
+56,Sai_56,65,Female,Kolkata,93519,1,Premium
+57,Aditya_57,62,Male,Bengaluru,129392,6,High Value
+58,Deepika_58,27,Female,Chennai,25482,5,Budget
+59,Vivaan_59,40,Male,Mumbai,107416,2,Budget
+60,Deepika_60,44,Male,Mumbai,133325,3,Regular
+61,Meera_61,19,Male,Pune,122548,15,Loyal
+62,Rahul_62,35,Male,Hyderabad,70140,14,Premium
+63,Kiran_63,32,Male,Ahmedabad,65830,5,Regular
+64,Rahul_64,19,Male,Kolkata,63025,5,Premium
+65,Priya_65,40,Female,Pune,143107,1,Premium
+66,Priya_66,29,Female,Bengaluru,34208,10,Loyal
+67,Pooja_67,64,Female,Kolkata,99457,9,Premium
+68,Kavya_68,54,Male,Delhi,25817,12,Loyal
+69,Aarav_69,51,Male,Pune,76531,2,Budget
+70,Aisha_70,38,Male,Delhi,86469,5,Loyal
+71,Sneha_71,43,Female,Chennai,45144,7,Loyal
+72,Sai_72,57,Female,Kolkata,91819,14,Premium
+73,Ananya_73,36,Male,Kolkata,122990,10,High Value
+74,Sneha_74,47,Female,Ahmedabad,108555,4,High Value
+75,Kiran_75,65,Male,Hyderabad,57196,9,High Value
+76,Sneha_76,23,Male,Delhi,49444,13,Regular
+77,Arjun_77,19,Male,Mumbai,148966,8,High Value
+78,Aditya_78,47,Female,Mumbai,114155,12,Loyal
+79,Kiran_79,43,Male,Chennai,105990,12,Premium
+80,Vihaan_80,45,Male,Chennai,125396,12,High Value
+81,Rohan_81,21,Male,Hyderabad,79829,3,Loyal
+82,Nikhil_82,53,Female,Ahmedabad,100301,14,High Value
+83,Meera_83,53,Female,Chennai,117472,14,Loyal
+84,Rohan_84,34,Male,Delhi,120376,13,High Value
+85,Kiran_85,58,Male,Delhi,77654,2,Budget
+86,Rahul_86,35,Female,Pune,137050,9,Premium
+87,Arjun_87,27,Male,Kolkata,110957,3,Regular
+88,Aditya_88,44,Female,Pune,91121,8,Loyal
+89,Vivaan_89,31,Female,Kolkata,138598,13,High Value
+90,Aarav_90,54,Female,Ahmedabad,20772,6,Budget
+91,Kavya_91,44,Male,Ahmedabad,48760,5,Loyal
+92,Kiran_92,19,Female,Pune,107670,11,Loyal
+93,Sai_93,47,Male,Bengaluru,138872,7,High Value
+94,Sanjay_94,60,Male,Hyderabad,104246,7,Regular
+95,Rohan_95,29,Male,Delhi,69689,6,Regular
+96,Rohan_96,38,Female,Kolkata,56471,13,Loyal
+97,Priya_97,23,Female,Bengaluru,118176,9,Premium
+98,Pooja_98,32,Male,Bengaluru,118858,1,Regular
+99,Krishna_99,19,Male,Mumbai,36544,8,Premium
+100,Sanjay_100,31,Female,Delhi,120518,6,Regular
+101,Aisha_101,56,Male,Chennai,146447,5,Premium
+102,Sanjay_102,19,Female,Kolkata,71990,12,Regular
+103,Aditya_103,55,Male,Hyderabad,111382,13,Budget
+104,Aisha_104,25,Male,Pune,89827,7,Budget
+105,Aditya_105,50,Female,Bengaluru,131355,7,Loyal
+106,Vihaan_106,45,Female,Ahmedabad,112708,3,Loyal
+107,Sai_107,64,Female,Ahmedabad,80931,7,High Value
+108,Priya_108,38,Male,Hyderabad,56559,15,Loyal
+109,Rahul_109,47,Female,Pune,23761,8,Budget
+110,Sai_110,49,Male,Pune,124573,5,Budget
+111,Priya_111,56,Female,Bengaluru,87715,4,Premium
+112,Rahul_112,64,Female,Ahmedabad,92768,13,Regular
+113,Kiran_113,59,Female,Ahmedabad,123931,1,Premium
+114,Ananya_114,32,Female,Mumbai,60135,11,High Value
+115,Pooja_115,48,Female,Kolkata,117771,9,Budget
+116,Pooja_116,62,Female,Delhi,60189,5,Regular
+117,Vihaan_117,64,Male,Pune,35670,12,High Value
+118,Sai_118,30,Male,Ahmedabad,56241,12,High Value
+119,Nikhil_119,56,Female,Hyderabad,129134,4,Budget
+120,Rahul_120,41,Male,Delhi,21854,12,High Value
+121,Arjun_121,35,Male,Bengaluru,92529,5,Regular
+122,Kiran_122,24,Male,Delhi,81524,8,Loyal
+123,Sneha_123,29,Male,Delhi,143347,14,Loyal
+124,Vihaan_124,22,Female,Ahmedabad,29710,10,Premium
+125,Arjun_125,27,Female,Hyderabad,52530,2,High Value
+126,Meera_126,56,Male,Kolkata,79049,15,Loyal
+127,Ananya_127,55,Female,Delhi,94531,10,Premium
+128,Aisha_128,65,Male,Mumbai,101987,4,Budget
+129,Aditya_129,28,Male,Chennai,92350,2,Regular
+130,Aarav_130,44,Female,Ahmedabad,58175,1,Regular
+131,Ananya_131,63,Female,Ahmedabad,29329,11,Regular
+132,Priya_132,58,Male,Kolkata,35043,9,Regular
+133,Arjun_133,35,Male,Hyderabad,27816,3,Budget
+134,Aisha_134,65,Female,Ahmedabad,36299,8,Budget
+135,Kavya_135,35,Female,Ahmedabad,30543,10,Premium
+136,Meera_136,65,Female,Delhi,23390,2,Regular
+137,Sanjay_137,55,Male,Delhi,95529,1,Regular
+138,Kiran_138,51,Female,Delhi,43788,10,Loyal
+139,Kiran_139,23,Female,Pune,73523,6,Budget
+140,Vihaan_140,28,Female,Kolkata,110921,8,Budget
+141,Kavya_141,53,Male,Ahmedabad,31542,6,Budget
+142,Sneha_142,25,Female,Bengaluru,106200,14,High Value
+143,Rohan_143,44,Male,Mumbai,87952,6,High Value
+144,Kiran_144,58,Female,Bengaluru,46680,5,High Value
+145,Arjun_145,36,Female,Ahmedabad,35915,1,High Value
+146,Rahul_146,63,Male,Delhi,92199,1,High Value
+147,Meera_147,23,Male,Hyderabad,80482,2,Regular
+148,Kiran_148,63,Female,Delhi,74459,14,Loyal
+149,Kiran_149,33,Female,Chennai,70277,4,High Value
+150,Nikhil_150,65,Male,Hyderabad,56208,13,Loyal
+151,Sneha_151,50,Female,Bengaluru,57072,12,Budget
+152,Sanjay_152,55,Female,Chennai,78529,9,Loyal
+153,Pooja_153,39,Female,Ahmedabad,142270,6,Regular
+154,Rahul_154,54,Female,Mumbai,132199,13,Loyal
+155,Vivaan_155,38,Female,Kolkata,70604,11,Regular
+156,Kiran_156,20,Male,Pune,133993,2,Loyal
+157,Vihaan_157,51,Female,Bengaluru,114692,3,Loyal
+158,Arjun_158,22,Female,Delhi,64375,10,Loyal
+159,Aditya_159,39,Female,Pune,102155,12,Loyal
+160,Deepika_160,20,Male,Mumbai,102727,11,Budget
+161,Rahul_161,65,Male,Kolkata,148232,2,Premium
+162,Rohan_162,28,Female,Bengaluru,26028,6,Premium
+163,Ananya_163,40,Female,Kolkata,39080,4,High Value
+164,Meera_164,54,Male,Chennai,42946,2,High Value
+165,Kavya_165,57,Male,Ahmedabad,139646,10,Regular
+166,Rahul_166,47,Female,Ahmedabad,53466,11,Premium
+167,Rohan_167,36,Male,Hyderabad,77898,6,High Value
+168,Ananya_168,58,Female,Delhi,79878,14,Budget
+169,Krishna_169,42,Female,Hyderabad,51091,7,High Value
+170,Pooja_170,54,Female,Delhi,22875,14,Loyal
+171,Priya_171,18,Male,Ahmedabad,129161,15,Budget
+172,Rahul_172,56,Female,Mumbai,103442,4,High Value
+173,Priya_173,61,Male,Hyderabad,138410,11,Premium
+174,Ananya_174,46,Male,Pune,115991,3,Premium
+175,Ananya_175,38,Female,Chennai,46318,3,High Value
+176,Pooja_176,51,Female,Chennai,53681,15,Loyal
+177,Ananya_177,65,Female,Hyderabad,81385,2,Regular
+178,Rahul_178,61,Female,Pune,31836,13,Loyal
+179,Aarav_179,34,Male,Ahmedabad,68311,11,Budget
+180,Sanjay_180,42,Female,Hyderabad,108452,4,Loyal
+181,Aarav_181,57,Female,Mumbai,104889,2,Loyal
+182,Ananya_182,59,Female,Hyderabad,38320,1,Premium
+183,Ananya_183,49,Male,Hyderabad,50775,15,High Value
+184,Arjun_184,42,Female,Pune,107881,12,High Value
+185,Meera_185,55,Male,Kolkata,105841,2,Loyal
+186,Aisha_186,44,Female,Bengaluru,110476,6,Regular
+187,Rohan_187,46,Male,Pune,33022,11,Budget
+188,Deepika_188,59,Female,Bengaluru,72184,5,Regular
+189,Vihaan_189,47,Male,Mumbai,104109,11,High Value
+190,Aarav_190,21,Female,Mumbai,149606,3,High Value
+191,Krishna_191,22,Male,Mumbai,126568,14,Regular
+192,Sneha_192,27,Male,Delhi,132513,3,Regular
+193,Deepika_193,34,Male,Hyderabad,106646,14,Premium
+194,Arjun_194,18,Female,Mumbai,97182,6,Premium
+195,Sai_195,34,Male,Chennai,117218,7,High Value
+196,Vihaan_196,65,Male,Ahmedabad,78756,13,Budget
+197,Nikhil_197,55,Male,Ahmedabad,86039,4,High Value
+198,Vivaan_198,64,Female,Ahmedabad,104323,1,Premium
+199,Kiran_199,43,Female,Hyderabad,84260,12,Loyal
+200,Aditya_200,23,Female,Chennai,28609,3,Budget
+201,Aisha_201,58,Female,Kolkata,98301,9,Budget
+202,Rohan_202,50,Female,Hyderabad,123952,12,Premium
+203,Deepika_203,64,Male,Kolkata,79186,15,Regular
+204,Meera_204,39,Female,Kolkata,74524,12,Premium
+205,Sneha_205,45,Female,Delhi,69060,3,Loyal
+206,Aditya_206,23,Male,Hyderabad,76606,2,Budget
+207,Arjun_207,53,Male,Pune,107819,2,Loyal
+208,Pooja_208,60,Female,Bengaluru,146929,5,High Value
+209,Ananya_209,40,Male,Mumbai,40280,11,Loyal
+210,Rahul_210,24,Female,Pune,35058,13,Budget
+211,Sanjay_211,32,Female,Bengaluru,99822,15,Budget
+212,Aarav_212,29,Female,Delhi,140787,6,Budget
+213,Aarav_213,29,Male,Kolkata,29120,3,Premium
+214,Aditya_214,65,Male,Kolkata,75028,8,Budget
+215,Sai_215,41,Female,Pune,121821,10,High Value
+216,Aditya_216,21,Male,Chennai,118885,10,Premium
+217,Aditya_217,35,Female,Kolkata,83656,10,Loyal
+218,Meera_218,35,Male,Hyderabad,65242,7,Premium
+219,Ananya_219,61,Female,Delhi,25952,4,Loyal
+220,Aisha_220,21,Male,Mumbai,59507,4,Regular
+221,Priya_221,36,Female,Hyderabad,21013,8,Loyal
+222,Sai_222,26,Female,Mumbai,85570,9,Budget
+223,Aditya_223,43,Male,Kolkata,22456,8,Premium
+224,Sneha_224,54,Female,Kolkata,112995,11,Loyal
+225,Ananya_225,25,Female,Bengaluru,146641,6,Regular
+226,Aisha_226,47,Female,Hyderabad,77240,14,Premium
+227,Rahul_227,45,Female,Hyderabad,71873,14,Budget
+228,Sneha_228,32,Female,Chennai,30011,9,Premium
+229,Nikhil_229,50,Male,Pune,66019,12,Regular
+230,Rahul_230,24,Male,Delhi,45856,3,High Value
+231,Arjun_231,59,Male,Chennai,144687,13,Loyal
+232,Rohan_232,54,Female,Pune,133278,11,Budget
+233,Arjun_233,46,Male,Ahmedabad,77961,11,Budget
+234,Priya_234,55,Male,Pune,86497,2,Budget
+235,Rohan_235,46,Male,Bengaluru,68331,14,Budget
+236,Aditya_236,59,Male,Kolkata,80648,10,High Value
+237,Vivaan_237,46,Male,Pune,99299,8,High Value
+238,Arjun_238,21,Female,Hyderabad,126295,15,Budget
+239,Aditya_239,50,Male,Bengaluru,52472,12,Loyal
+240,Rohan_240,51,Male,Pune,68870,15,Budget
+241,Kavya_241,44,Female,Bengaluru,123445,11,Budget
+242,Aditya_242,39,Male,Kolkata,57243,5,High Value
+243,Arjun_243,39,Male,Chennai,140159,6,Budget
+244,Kavya_244,26,Male,Delhi,93259,7,Budget
+245,Arjun_245,60,Male,Kolkata,86648,6,Premium
+246,Pooja_246,37,Male,Mumbai,64791,13,Loyal
+247,Krishna_247,32,Male,Chennai,30114,5,Premium
+248,Nikhil_248,52,Male,Pune,134870,13,High Value
+249,Arjun_249,56,Female,Chennai,41266,3,High Value
+250,Sai_250,64,Female,Bengaluru,73852,6,Regular
+251,Rohan_251,57,Female,Ahmedabad,50671,9,Regular
+252,Ananya_252,48,Male,Pune,108907,10,Loyal
+253,Rohan_253,36,Female,Kolkata,146650,3,Regular
+254,Aisha_254,26,Female,Bengaluru,104040,8,Budget
+255,Deepika_255,24,Male,Delhi,30993,13,Regular
+256,Priya_256,46,Male,Kolkata,32021,15,Regular
+257,Rohan_257,40,Male,Kolkata,26980,7,High Value
+258,Pooja_258,33,Female,Hyderabad,69140,4,Premium
+259,Sneha_259,24,Female,Chennai,38035,1,Budget
+260,Kiran_260,62,Male,Ahmedabad,78799,10,Premium
+261,Aditya_261,19,Female,Mumbai,129440,3,High Value
+262,Aisha_262,51,Female,Hyderabad,121734,5,Regular
+263,Ananya_263,25,Male,Mumbai,75027,11,High Value
+264,Rohan_264,22,Male,Ahmedabad,98215,9,Premium
+265,Nikhil_265,54,Male,Chennai,58177,7,Premium
+266,Aisha_266,40,Male,Kolkata,44551,11,Premium
+267,Nikhil_267,41,Male,Bengaluru,71177,14,Loyal
+268,Vivaan_268,58,Female,Pune,53246,12,Premium
+269,Pooja_269,22,Female,Mumbai,116068,11,Premium
+270,Sanjay_270,65,Female,Chennai,25811,6,High Value
+271,Sneha_271,59,Male,Ahmedabad,148557,12,Loyal
+272,Sai_272,26,Male,Ahmedabad,24847,5,Regular
+273,Vivaan_273,30,Male,Pune,142338,5,High Value
+274,Kavya_274,52,Female,Delhi,24799,13,Regular
+275,Ananya_275,40,Male,Pune,55811,2,Budget
+276,Meera_276,43,Female,Kolkata,64438,3,Loyal
+277,Kiran_277,41,Female,Hyderabad,115300,7,Premium
+278,Meera_278,56,Male,Delhi,62101,2,Premium
+279,Sneha_279,60,Female,Delhi,78447,10,Loyal
+280,Sai_280,62,Female,Pune,78606,1,Budget
+281,Aisha_281,45,Female,Bengaluru,29835,11,Loyal
+282,Pooja_282,50,Male,Bengaluru,38714,14,High Value
+283,Rohan_283,20,Male,Hyderabad,50932,13,Budget
+284,Pooja_284,42,Male,Chennai,109006,8,Budget
+285,Pooja_285,46,Male,Chennai,89397,6,Loyal
+286,Sneha_286,59,Female,Mumbai,145897,2,Premium
+287,Sai_287,49,Female,Hyderabad,54311,13,Budget
+288,Rohan_288,31,Female,Ahmedabad,46237,2,Regular
+289,Aditya_289,46,Male,Ahmedabad,31506,13,Budget
+290,Pooja_290,63,Male,Delhi,136828,5,Regular
+291,Sai_291,41,Male,Hyderabad,149123,4,Regular
+292,Rahul_292,49,Male,Pune,92616,10,Budget
+293,Rohan_293,53,Male,Hyderabad,28617,5,Loyal
+294,Kiran_294,51,Female,Kolkata,127916,10,Premium
+295,Arjun_295,38,Male,Ahmedabad,81057,11,High Value
+296,Pooja_296,26,Male,Chennai,76704,9,Premium
+297,Vihaan_297,51,Male,Delhi,41581,3,Budget
+298,Rahul_298,40,Female,Hyderabad,52847,4,High Value
+299,Priya_299,26,Female,Hyderabad,85873,11,Regular
+300,Sanjay_300,55,Male,Chennai,106341,10,High Value
+301,Sneha_301,54,Male,Bengaluru,30646,1,High Value
+302,Priya_302,59,Male,Kolkata,101016,11,Premium
+303,Kiran_303,58,Female,Delhi,83300,4,Loyal
+304,Ananya_304,47,Male,Bengaluru,40719,8,Loyal
+305,Kiran_305,47,Male,Pune,99516,3,Budget
+306,Sneha_306,64,Female,Kolkata,37139,13,Budget
+307,Nikhil_307,53,Male,Pune,51685,8,Premium
+308,Priya_308,46,Male,Chennai,32689,1,Budget
+309,Kavya_309,57,Female,Mumbai,146181,14,Regular
+310,Sneha_310,54,Female,Mumbai,120023,3,Loyal
+311,Nikhil_311,47,Female,Delhi,85191,1,Premium
+312,Kavya_312,50,Female,Mumbai,48199,10,Budget
+313,Vivaan_313,21,Female,Ahmedabad,98317,15,Loyal
+314,Ananya_314,52,Male,Hyderabad,76482,3,Budget
+315,Pooja_315,43,Female,Bengaluru,72505,1,High Value
+316,Deepika_316,30,Female,Delhi,29637,7,High Value
+317,Rohan_317,53,Female,Hyderabad,36864,2,Loyal
+318,Pooja_318,39,Female,Chennai,46090,10,High Value
+319,Kavya_319,50,Male,Bengaluru,25100,3,Budget
+320,Kiran_320,51,Female,Chennai,99463,15,High Value
+321,Arjun_321,38,Female,Chennai,71505,10,Budget
+322,Sanjay_322,39,Female,Delhi,82245,14,Premium
+323,Pooja_323,39,Male,Kolkata,96507,5,Premium
+324,Aisha_324,48,Female,Mumbai,114555,1,High Value
+325,Kiran_325,28,Female,Chennai,127696,11,Regular
+326,Vivaan_326,54,Male,Mumbai,22482,8,Budget
+327,Meera_327,27,Female,Mumbai,73788,9,High Value
+328,Kiran_328,65,Male,Chennai,87984,4,High Value
+329,Sneha_329,60,Female,Kolkata,61124,3,Loyal
+330,Deepika_330,39,Female,Delhi,99963,8,Regular
+331,Rahul_331,35,Female,Mumbai,143402,5,Budget
+332,Krishna_332,62,Female,Pune,82888,6,High Value
+333,Priya_333,36,Male,Kolkata,137409,7,Budget
+334,Arjun_334,36,Male,Delhi,145214,12,Premium
+335,Pooja_335,46,Female,Ahmedabad,48047,4,High Value
+336,Priya_336,53,Female,Chennai,34316,10,High Value
+337,Rahul_337,33,Male,Mumbai,103616,4,Premium
+338,Vihaan_338,44,Female,Ahmedabad,33178,11,Regular
+339,Aarav_339,53,Male,Kolkata,105575,15,Loyal
+340,Kiran_340,59,Male,Delhi,62096,5,Premium
+341,Aditya_341,59,Male,Bengaluru,139698,15,Regular
+342,Meera_342,29,Male,Kolkata,123279,8,Regular
+343,Ananya_343,20,Male,Delhi,94443,10,Premium
+344,Sneha_344,36,Female,Ahmedabad,136557,3,High Value
+345,Rohan_345,35,Male,Hyderabad,63343,3,Loyal
+346,Priya_346,63,Male,Bengaluru,116549,6,Budget
+347,Sanjay_347,61,Male,Chennai,100079,14,Loyal
+348,Meera_348,50,Female,Hyderabad,72538,11,Premium
+349,Sai_349,26,Female,Pune,142660,4,Premium
+350,Priya_350,42,Male,Ahmedabad,118796,5,Budget
+351,Ananya_351,55,Male,Delhi,105679,6,Regular
+352,Vivaan_352,60,Male,Ahmedabad,60213,3,Loyal
+353,Nikhil_353,63,Female,Hyderabad,103717,15,Budget
+354,Pooja_354,57,Male,Mumbai,145483,3,Loyal
+355,Arjun_355,47,Female,Kolkata,112004,9,Loyal
+356,Deepika_356,60,Male,Mumbai,109173,13,High Value
+357,Aditya_357,51,Female,Pune,30237,15,High Value
+358,Vihaan_358,21,Male,Chennai,41566,6,High Value
+359,Rohan_359,25,Male,Ahmedabad,31919,15,High Value
+360,Rohan_360,21,Female,Chennai,87272,7,Loyal
+361,Sanjay_361,21,Female,Delhi,114801,1,Loyal
+362,Priya_362,18,Male,Hyderabad,25936,7,Budget
+363,Aditya_363,52,Male,Hyderabad,149254,15,Loyal
+364,Vivaan_364,36,Female,Chennai,120790,3,Loyal
+365,Pooja_365,42,Female,Kolkata,69236,2,High Value
+366,Arjun_366,59,Female,Hyderabad,43392,9,Loyal
+367,Nikhil_367,26,Male,Bengaluru,119113,1,Budget
+368,Rohan_368,61,Female,Kolkata,127919,4,Regular
+369,Rohan_369,40,Male,Delhi,44704,15,Premium
+370,Vivaan_370,60,Female,Bengaluru,51544,4,Premium
+371,Vihaan_371,56,Male,Ahmedabad,98352,11,Premium
+372,Rahul_372,65,Male,Kolkata,77535,4,High Value
+373,Krishna_373,21,Male,Delhi,50692,14,High Value
+374,Sneha_374,54,Female,Mumbai,59552,15,Regular
+375,Nikhil_375,32,Female,Delhi,56064,1,High Value
+376,Sanjay_376,65,Male,Kolkata,92856,8,Premium
+377,Pooja_377,59,Female,Pune,111266,7,Loyal
+378,Arjun_378,37,Female,Chennai,118882,9,Loyal
+379,Rahul_379,32,Female,Chennai,125614,8,Premium
+380,Deepika_380,44,Female,Chennai,70910,4,Budget
+381,Krishna_381,39,Male,Ahmedabad,131035,6,Premium
+382,Deepika_382,64,Male,Bengaluru,55187,7,High Value
+383,Aisha_383,20,Male,Mumbai,125467,13,High Value
+384,Deepika_384,31,Female,Mumbai,133963,15,Budget
+385,Ananya_385,18,Male,Mumbai,146101,12,Premium
+386,Kiran_386,33,Male,Kolkata,139947,4,High Value
+387,Sneha_387,36,Female,Ahmedabad,89946,11,Budget
+388,Ananya_388,34,Female,Ahmedabad,81080,2,Loyal
+389,Sneha_389,31,Female,Pune,74254,1,High Value
+390,Rahul_390,65,Male,Bengaluru,54180,9,High Value
+391,Sanjay_391,64,Female,Delhi,39976,4,Budget
+392,Rahul_392,42,Male,Ahmedabad,92173,11,Budget
+393,Priya_393,49,Female,Ahmedabad,42050,12,Budget
+394,Sai_394,26,Female,Chennai,140179,15,High Value
+395,Vivaan_395,51,Male,Hyderabad,143887,14,Premium
+396,Aarav_396,44,Male,Mumbai,28908,12,Regular
+397,Aarav_397,31,Female,Pune,27923,10,High Value
+398,Kiran_398,60,Female,Bengaluru,20866,9,High Value
+399,Meera_399,18,Male,Delhi,90220,5,Premium
+400,Nikhil_400,62,Female,Chennai,34026,15,Premium
